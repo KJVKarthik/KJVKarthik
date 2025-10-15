@@ -1,0 +1,46 @@
+body {
+    /* Smooth transition for the color change */
+    transition: background-color 0.5s ease;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-color: #F1F5F8; /* Default background */
+    font-family: sans-serif;
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+#colorDisplay {
+    color: #007bff; /* Highlight color */
+    font-weight: bold;
+}
+
+#btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 3px solid #333;
+    border-radius: 8px;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+#btn:hover {
+    background-color: #333;
+    color: white;
+}
